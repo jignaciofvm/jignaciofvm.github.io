@@ -1,324 +1,333 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-preview="false" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nacho. Organizational Intelligence, strategy, data and operations. Think in weeks. Build for years.">
+<meta name="theme-color" content="#0e141b">
 
-  <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-127127643-1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'UA-127127643-1');
-    </script>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Jose Ignacio Fernández</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="public/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom fonts for this template -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
-    <!-- Plugin CSS -->
-    <link href="public/vendor/magnific-popup/magnific-popup.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="public/css/creative.css" rel="stylesheet">
-
-  </head>
-
-  <body id="page-top">
-
-    <!-- Navigation -->
+<title>Nacho | Work, life & philosophy</title>
 
 
-    <header class="masthead text-center text-white d-flex">
-      <div class="container my-auto">
-        <div class="row">
-          <div class="col-lg-10 mx-auto">
-            <h1 class="text">
-              <strong>Hello there! <br>I'm Nacho</strong>
-            </h1>
+<style>
+:root{color-scheme:light;--paper:#f9fafb;--ink:#1d2b31;--muted:#54636a;--blue:#466b80;--rule:#d8e0e4;--photo:#e8eef1;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:2rem}body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.76 var(--sans);-webkit-font-smoothing:antialiased}p,h1,h2,h3{margin:0}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:4px}button,input{font:inherit}button{cursor:pointer}h1,h2{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.047em}h2{font-size:clamp(2rem,4vw,3.3rem)}h3{font-size:1.025rem;font-weight:650;line-height:1.35}p{color:var(--muted)}.skip{position:absolute;left:1rem;top:-5rem;background:var(--ink);color:#fff;padding:.7rem 1rem;z-index:20}.skip:focus{top:1rem}
+.layout{width:min(calc(100% - 5rem),70rem);margin-inline:auto;display:grid;grid-template-columns:12rem minmax(0,1fr);column-gap:clamp(3rem,7vw,7.75rem);align-items:start}.sidebar{position:sticky;top:3.3rem;padding:3.3rem 0 2rem;align-self:start}.brand{display:inline-block;font-family:var(--serif);font-size:2.1rem;letter-spacing:-.05em;line-height:1.1}.brand span{color:var(--blue)}nav{display:flex;flex-direction:column;align-items:flex-start;gap:.22rem;margin-top:3rem}nav a{font-size:.955rem;color:var(--muted);padding:.38rem 0;min-height:2.3rem;display:flex;align-items:center}nav a:hover,nav a[aria-current=location]{color:var(--blue);text-decoration:underline;text-underline-offset:.35rem;text-decoration-thickness:1px}nav a[aria-current=location]{font-weight:600}.sidebar-note{font-size:.875rem;line-height:1.5;color:var(--muted);margin-top:3rem;max-width:9rem}
+main{min-width:0;padding:4.7rem 0 1.5rem}.hero{padding:1.8rem 0 4.3rem;border-bottom:1px solid var(--rule)}.hero h1{font-size:clamp(3.2rem,6.1vw,5.5rem);line-height:1.04;margin-bottom:1.65rem;letter-spacing:-.048em}.hero h1 span{display:block;color:var(--blue)}.sub{font-size:1.04rem;line-height:1.7;max-width:36rem}.hero .quote{font-family:var(--serif);font-size:1.55rem;color:var(--ink);letter-spacing:-.015em;margin-top:2.1rem}.section{padding:3.7rem 0 4rem;border-bottom:1px solid var(--rule)}.section h2{margin-bottom:1.1rem}.subtitle{font-size:1rem;font-weight:600;color:var(--blue);margin-top:.25rem;margin-bottom:1.1rem}.lead{font-size:1.09rem;line-height:1.75;max-width:45rem}.list{margin:2rem 0 0;padding:0;list-style:none}.list li{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:1.35rem;padding:1.1rem 0;border-top:1px solid var(--rule)}.list li p{line-height:1.62;font-size:1rem}.list li h3{margin-top:.15rem}.timeline{margin-top:2.5rem}.timeline h3{font-family:var(--serif);font-size:1.35rem;font-weight:400;color:var(--ink);margin-bottom:1rem;letter-spacing:-.02em}.timeline-line{display:grid;grid-template-columns:6.25rem 1fr;gap:1rem;align-items:baseline;padding:.7rem 0;border-top:1px solid var(--rule)}.timeline-line time{font-variant-numeric:tabular-nums;color:var(--blue);font-size:.94rem;font-weight:600;white-space:nowrap}.timeline-line p{font-size:.97rem}
+.life-grid{display:grid;grid-template-columns:minmax(0,1fr) 10.5rem;gap:2.5rem;align-items:start}.life-copy p{font-size:1.08rem;line-height:1.7;max-width:29rem}.portrait{aspect-ratio:3/4;width:100%;display:grid;place-items:center;overflow:hidden;background:var(--photo);border:1px solid var(--rule)}.portrait img{width:100%;height:100%;object-fit:cover}.portrait .placeholder{font-size:.875rem;color:var(--muted);padding:1rem;text-align:center}.principles{margin-top:1.7rem;display:grid;gap:1.2rem;max-width:42rem}.principles article{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:1.3rem;align-items:start}.principles h3{font-family:var(--serif);font-size:1.25rem;font-weight:400;letter-spacing:-.02em;margin-top:.03rem}.principles p{font-size:1rem;line-height:1.65}
+footer{padding:2.2rem 0 3.4rem;display:flex;align-items:start;gap:1.5rem;justify-content:space-between}.footer-note{font-family:var(--serif);font-size:1.25rem;line-height:1.4;color:var(--ink)}.social{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:1.1rem;align-items:center;margin-bottom:.65rem}.social a{font-size:.95rem;color:var(--blue);text-decoration:underline;text-underline-offset:.2rem}.social .unconfigured{font-size:.93rem;color:var(--muted)}.edit-btn{background:transparent;border:0;border-bottom:1px solid var(--rule);padding:.2rem 0;color:var(--muted);font-size:.875rem}.edit-btn:hover{color:var(--blue)}.preview-only{display:none}html[data-preview="true"] .preview-only{display:inline-block}html[data-preview="true"] dialog.preview-only:not([open]){display:none}html[data-preview="true"] dialog.preview-only[open]{display:block}.footer-right{text-align:right}
+dialog{color:var(--ink);background:var(--paper);border:1px solid var(--rule);width:min(31rem,calc(100% - 2rem));padding:1.8rem;max-height:calc(100vh - 2rem);overflow:auto;border-radius:.5rem}dialog::backdrop{background:#17283266}dialog h2{font:400 2rem/1.1 var(--serif);letter-spacing:-.03em}dialog p{margin:.65rem 0 1rem;font-size:.94rem}dialog label{display:block;font-size:.9rem;font-weight:600;margin:1rem 0 .35rem}dialog input:not([type=file]){width:100%;border:1px solid var(--rule);background:white;color:var(--ink);padding:.6rem .7rem;border-radius:.2rem}input[type=file]{max-width:100%;font-size:.9rem}dialog .actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}dialog button{border:1px solid var(--rule);border-radius:.2rem;background:transparent;padding:.55rem .85rem;color:var(--ink)}dialog button.primary{background:var(--blue);color:white;border-color:var(--blue)}#edit-status{min-height:1.4rem;color:var(--blue);font-size:.9rem;margin-top:.7rem}
+@media(min-width:1050px){.hero h1{font-size:clamp(4.3rem,6vw,5.5rem)}}
+@media(max-width:850px){html{scroll-padding-top:5.7rem}.layout{width:min(calc(100% - 3rem),43rem);display:block}.sidebar{position:sticky;top:0;background:var(--paper);z-index:5;display:flex;justify-content:space-between;align-items:center;gap:1.4rem;padding:1rem 0 .82rem;border-bottom:1px solid var(--rule)}.brand{font-size:1.8rem}nav{margin:0;flex-direction:row;gap:1.2rem;align-items:center}nav a{font-size:.95rem;min-height:2.5rem;padding:.45rem 0}.sidebar-note{display:none}main{padding:1.8rem 0 0}.hero{padding:1.3rem 0 3.4rem}.hero h1{font-size:clamp(3.3rem,8.7vw,5.1rem)}.section{padding:3rem 0 3.3rem}}
+@media(max-width:520px){.layout{width:calc(100% - 2rem)}.sidebar{gap:.65rem;padding:.78rem 0 .7rem}.brand{font-size:1.5rem}nav{gap:.8rem}nav a{font-size:.875rem;min-height:2.5rem;white-space:nowrap}.hero h1{font-size:clamp(2.95rem,11.3vw,3.8rem);line-height:1.03;margin-bottom:1.3rem}.hero{padding:1.3rem 0 2.8rem}.hero .quote{font-size:1.3rem;margin-top:1.6rem}.sub{font-size:1rem}.section{padding:2.65rem 0 2.85rem}.section h2{margin-bottom:.8rem}.lead{font-size:1rem}.list{margin-top:1.5rem}.list li,.principles article{display:block;padding:1rem 0}.list li h3,.principles h3{margin:0 0 .45rem}.principles{gap:0;margin-top:1.2rem}.principles article{border-top:1px solid var(--rule)}.timeline-line{grid-template-columns:5.4rem 1fr;gap:.6rem}.timeline-line time{font-size:.9rem}.life-grid{grid-template-columns:1fr;gap:1.5rem}.portrait{width:9.5rem}.life-copy p{font-size:1rem}footer{flex-direction:column;gap:1rem;padding:1.75rem 0 2.6rem}.footer-right{text-align:left}.social{justify-content:flex-start}}
+@media(max-width:350px){.sidebar{flex-wrap:wrap;gap:.05rem}.brand{width:100%}nav{width:100%;justify-content:space-between}.hero h1{font-size:2.7rem}html{scroll-padding-top:7rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-            <hr>
-          </div>
-          <div class="col-lg-8 mx-auto">
-            <p class="text mb-5">Industrial Engineer & Data Analyst</p>
-            <a class="btn btn-primary btn-xl js-scroll-trigger order" href="#head-xp">EXPLORE</a>
-          </div>
-        </div>
-      </div>
-    </header>
+:root{color-scheme:dark;--paper:#101b22;--ink:#e7edf1;--muted:#afc0ca;--blue:#8ebcd2;--rule:#304651;--photo:#253b46;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--serif:var(--sans)}
+.layout{width:min(calc(100% - 4.5rem),66rem);grid-template-columns:11rem minmax(0,1fr);column-gap:clamp(3rem,6vw,6rem)}
+.sidebar{padding:3.5rem 1.6rem 3rem 0;border-right:1px solid var(--rule)}.brand{font-family:var(--sans);font-size:1.9rem;font-weight:600;letter-spacing:-.065em}nav{margin-top:2.5rem;gap:.35rem}nav a{font-family:var(--mono);font-size:.9rem;letter-spacing:-.03em}.sidebar-note{display:none}
+main{padding-top:4.7rem}.hero{padding:2.2rem 0 4.25rem}.hero h1{font-family:var(--sans);font-size:clamp(3.2rem,5.6vw,5.3rem);font-weight:550;letter-spacing:-.065em;line-height:1.01}
+.hero .quote{font-family:var(--mono);letter-spacing:-.04em;font-size:1rem;color:var(--blue);margin-top:2.4rem}.section h2{font-family:var(--sans);font-size:clamp(2rem,4vw,2.95rem);font-weight:550;letter-spacing:-.055em}.subtitle{font-family:var(--mono);font-size:.9rem;letter-spacing:-.03em}
+.timeline h3,.principles h3,.footer-note{font-family:var(--sans);font-size:1.08rem;font-weight:600}.timeline-line time,.social a,.social .unconfigured,.edit-btn{font-family:var(--mono);font-size:.88rem}
+dialog{background:#1b2c37;border-color:var(--rule)}dialog::backdrop{background:#03090dc9}dialog input:not([type=file]){background:#12232e;color:var(--ink)}dialog button.primary{color:#10202a;background:var(--blue);border-color:var(--blue)}.skip{background:var(--blue);color:#15252c}
+@media(max-width:850px){.layout{display:block;width:min(calc(100% - 3rem),45rem)}.sidebar{border-right:0;border-bottom:1px solid var(--rule);padding:1rem 0 .8rem}.brand{font-size:1.7rem}nav{margin:0;gap:1.2rem}main{padding:1.5rem 0 0}.hero{padding:2.2rem 0 3.25rem}.hero h1{font-size:clamp(3.1rem,8.2vw,4.7rem)}}
+@media(max-width:520px){.layout{width:calc(100% - 2rem)}.sidebar{gap:.6rem;padding:.75rem 0 .65rem}.brand{font-size:1.45rem}nav{gap:.68rem}nav a{font-size:.82rem}.hero{padding:1.5rem 0 2.8rem}.hero h1{font-size:clamp(2.85rem,10vw,3.8rem)}.hero .quote{font-size:.88rem;margin-top:1.6rem}}
+@media(max-width:350px){.sidebar{flex-wrap:wrap;gap:.05rem}.brand{width:100%}nav{width:100%;justify-content:space-between}.hero h1{font-size:2.55rem}html{scroll-padding-top:7rem}}
 
 
-    <section id="services">
-      <section class="container">
-        <div class="row">
-          <div class="col-lg-12 text-center">
-            <h2 id="head-xp" class="section-heading">Experiences & Projects</h2>
-            <hr class="my-4">
-          </div>
-        </div>
-      </section>
-      <section class="p-0" id="portfolio">
-        <div class="container-fluid p-0">
-          <div class="row no-gutters popup-gallery">
-	 <div class="col-lg-4 col-sm-6">
-                <div class="portfolio-box">
-                  <img class="img-fluid" src="public/img/portfolio/Jobandtalent.jpg" alt="">
-                  <div class="portfolio-box-caption">
-                    <div class="portfolio-box-caption-content">
-                      <div class="project-category text-faded">
-                        Jobandtalent
-                      </div>
-                      <div class="project-name">
-                        Ops Analyst
-                      </div>
-                      <div class="text-content">
-                        <p>
-                          <a href="" data-toggle="modal" data-target="#jt-modal" ><i class="fas fa-info-circle fa-1x mb-3"></i> More information</a>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
- 		              <!-- Modal -->
-                  <div class="modal fade" id="jt-modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-                    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
-                      <div class="modal-content">
-                        <div class="modal-header">
-                          <h5 class="modal-title" id="exampleModalLongTitle">People Ops Analyst - Jobandtalent</h5>
-                          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                            <span aria-hidden="true">&times;</span>
-                          </button>
-                        </div>
-                        <div class="modal-body">
-                          <span class="text-date-xp">September 2021 - Present</span>
-                          </br>
-                          </br>
-                          Jobandtalent’s mission is to improve the employability of millions of workers in the job market. With annual revenues of >€1bn, Jobandtalent is backed by world-leading investors, such as Softbank, Atomico, SEEK, Blackrock and Kinnevik, and recognized by the FT as Europe’s 10th fastest growing startup in 2021. Our technology platform employs hundreds of thousands of workers in companies like Amazon, XPO, Walmart, P&G and H&M, and we have offices in the UK, France, Spain, Portugal, Germany, Sweden, Mexico, Colombia and the United States.
-                          </br>
-                          </br>
-                           As part of the People Strategy Team, my goal is to help to create an analytical culture within the HR team, developing data-driven insights to inform talent decisions and improving workforce processes.
-                          </br>
-                          </br>
-                          <h6 class="modal-title-tools">Scope</h6>
-                          <span class="badge">Process Optimization</span>
-                          <span class="badge">Data Analysis</span>
-                          <span class="badge">Data-Ops</span>
-                          </br>
-                          </br>
-                          <h6 class="modal-title-tools">Tools</h6>
+/* Same layout, two color palettes. No gradients or dependencies. */
+:root[data-theme="light"]{color-scheme:light;--paper:#f8fafb;--ink:#17262e;--muted:#4e626d;--blue:#376f8b;--rule:#d3dfe4;--photo:#e7eef1}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#101b22;--ink:#e7edf1;--muted:#afc0ca;--blue:#8ebcd2;--rule:#304651;--photo:#253b46}
+:root[data-theme="light"] dialog{background:var(--paper)}:root[data-theme="light"] dialog::backdrop{background:#17283266}:root[data-theme="light"] dialog input:not([type=file]){background:white;color:var(--ink)}:root[data-theme="light"] dialog button.primary{background:var(--blue);color:white}:root[data-theme="light"] .skip{color:white;background:var(--ink)}
+.theme-switch{display:flex;align-items:center;gap:.45rem;margin-top:2rem;color:var(--muted);font-family:var(--mono);font-size:.875rem;white-space:nowrap}.theme-option{font:inherit;color:var(--muted);background:none;border:0;border-bottom:1px solid transparent;padding:.3rem 0;min-height:2.25rem}.theme-option:hover{color:var(--blue)}.theme-option[aria-pressed=true]{color:var(--blue);border-bottom-color:var(--blue);font-weight:650}
+@media(max-width:850px){.sidebar{display:grid;grid-template-columns:1fr auto;grid-template-areas:"brand theme" "nav nav";gap:.4rem 1rem;padding:.8rem 0 .65rem}.brand{grid-area:brand;width:auto}.theme-switch{grid-area:theme;margin:0}.sidebar nav{grid-area:nav;margin:0;justify-content:space-between;gap:1rem;width:100%;max-width:23rem;min-height:2.4rem}.sidebar nav a{min-height:2.25rem}.theme-option{min-height:2rem}html{scroll-padding-top:7.8rem}}
+@media(max-width:520px){.sidebar{gap:.15rem .65rem;padding:.65rem 0 .6rem}.theme-switch{font-size:.82rem}.sidebar nav{gap:.65rem}.theme-option{padding:.2rem 0}.sidebar nav a{font-size:.875rem}}
+@media(max-width:350px){.sidebar{display:grid}.brand{width:auto}.sidebar nav{width:100%;gap:.25rem}.sidebar nav a{font-size:.82rem}}
 
-                           <span class="badge"><i class="fab fa-google"></i> Google Sheets</span>
-                           <span class="badge"><i class="fab fa-google"></i> Google Query</span>
-	    		   <span class="badge"><i class="fab fa-node-js"></i> Google Script</span>
-                           <span class="badge"><i class="fas fa-database"></i> SQL Databases</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-              </div>
-              <div class="col-lg-4 col-sm-6">
-                <div class="portfolio-box">
-                  <img class="img-fluid" src="public/img/portfolio/god_save_the_foot.jpg" alt="">
-                  <div class="portfolio-box-caption">
-                    <div class="portfolio-box-caption-content">
-                      <div class="project-category text-faded">
-                        Soccer Analytics
-                      </div>
-                      <div class="project-name">
-                        Master Final Thesis
-                      </div>
-                      <div class="text-content">
-                        <p>
-                          <a target="_blank" href="https://github.com/jignaciofvm/Soccer-Analytics"><i class="fab fa-github"></i> Read on GitHub</a>
-			 </br>
-			  <a target="_blank" href="https://medium.com/@jignaciofvm/soccer-analytics-the-value-of-data-in-soccer-f452017886e3"><i class="fab fa-medium fa-1x mb-3"></i> Read on Medium</a>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-4 col-sm-6">
-                <div class="portfolio-box">
-                  <img class="img-fluid" src="public/img/portfolio/happiness.jpg" alt="">
-                  <div class="portfolio-box-caption">
-                    <div class="portfolio-box-caption-content">
-                      <div class="project-category text-faded">
-                        Personal Project
-                      </div>
-                      <div class="project-name">
-                        What makes people happy?
-                      </div>
-                      <div class="text-content">
-                        <p>
-                          <a target="_blank" href="https://github.com/jignaciofvm/Happiness-Exploratory-Data-Analysis"><i class="fab fa-github"></i> Read on GitHub</a>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-	      </div>
-              <div class="col-lg-4 col-sm-6">
-                <div class="portfolio-box">
-                  <img class="img-fluid" src="public/img/portfolio/MS.jpg" alt="">
-                  <div class="portfolio-box-caption">
-                    <div class="portfolio-box-caption-content">
-                      <div class="project-category text-faded">
-                        Management Solutions
-                      </div>
-                      <div class="project-name">
-                        Senior Consultant
-                      </div>
-                      <div class="text-content">
-                        <p>
-                          <a href="" data-toggle="modal" data-target="#om-modal" ><i class="fas fa-info-circle fa-1x mb-3"></i> More information</a>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
- 		<!-- Modal -->
-                  <div class="modal fade" id="om-modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
-                    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
-                      <div class="modal-content">
-                        <div class="modal-header">
-                          <h5 class="modal-title" id="exampleModalLongTitle">Senior Consultant - Management Solutions</h5>
-                          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                            <span aria-hidden="true">&times;</span>
-                          </button>
-                        </div>
-                        <div class="modal-body">
-                          <span class="text-date-xp">September 2018 - Septembre 2020</span>
-                          </br>
-                          </br>
-                          Management Solutions is an international consulting firm whose core mission is to deliver business, risk, financial, organization, technology, and process-related advisory service.
-                          </br>
-                          </br>
-                          I worked for clients in different countries such as Spain, Portugal & USA
-                          </br>
-                          </br>
-                          Project 1: Managed a client’s accounting Migration Plan in Spain and Portugal: included weekly validations, simulated technology tests, and monitored the overall project status.
-			                    </br>
-			                    Project 2: Collaborated with the optimization of a risk-management tool and simulate the technological processes for a mayor Spanish bank
-                          </br>
-			                    Project 3: Definition of requirements for the implementation of the New Definition of Default for the U.S. branch of the bank.
-                          </br>
-			                    </br>
-                          <h6 class="modal-title-tools">Scope</h6>
-                          <span class="badge">Process Optimization</span>
-                          <span class="badge">Data Analysis</span>
-                          <span class="badge">Data-Ops</span>
-                          </br>
-                          </br>
-                          <h6 class="modal-title-tools">Tools</h6>
-                           <span class="badge"><i class="fab fa-file-excel"></i> Microsoft Excel</span>
-                           <span class="badge">VBA</span>
-                           <span class="badge"><i class="fab fa-microsoft"></i> Microsoft Access</span>
-                           <span class="badge"><i class="fab fa-microsoft"></i> Microsoft PowerPoint</span>			
-                           <span class="badge"><i class="fas fa-database"></i> SQL Databases</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-              </div>
-              <div class="col-lg-4 col-sm-6">
-                <div class="portfolio-box">
-                  <img class="img-fluid" src="public/img/portfolio/event.jpg" alt="">
-                  <div class="portfolio-box-caption">
-                    <div class="portfolio-box-caption-content">
-                      <div class="project-category text-faded">
-                        Online Competition: DrivenData
-                      </div>
-                      <div class="project-name">
-                        Pump It Up: Data Mining the Water Table
-                      </div>
-                      <div class="text-content">
-                        <p>
-                          <a target="_blank" href="https://github.com/jignaciofvm/PUMP-IT-UP-COMPETITION"><i class="fab fa-github"></i> Read on GitHub</a>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-4 col-sm-6">
-                <div class="portfolio-box">
-                  <img class="img-fluid" src="public/img/portfolio/Champions.jpg" alt="">
-                  <div class="portfolio-box-caption">
-                    <div class="portfolio-box-caption-content">
-                      <div class="project-category text-faded">
-                        Personal Project
-                      </div>
-                      <div class="project-name">
-                        UCL Analysis: which player(s) has been the most decisive in the last 6 years
-                      </div>
-                      <div class="text-content">
-                        <p>
-                          <a target="_blank" href="https://medium.com/@jignaciofvm/champions-league-analysis-which-player-s-has-been-the-most-decisive-in-the-last-6-years-ce5fc33c6a87"><i class="fab fa-medium fa-1x mb-3"></i> Read on Medium</a>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
 
-          </div>
-        </div>
-      </section>
+/* Orbit: one custom vector motif, sharp editorial lines, two accessible themes. */
+:root[data-theme="dark"]{--paper:#0e141b;--ink:#f0f3f6;--muted:#a9bac7;--blue:#8ebee2;--rule:#283947;--photo:#1e2c39}
+:root[data-theme="light"]{--paper:#f8fafc;--ink:#142332;--muted:#4b6170;--blue:#316d9b;--rule:#d3dfe7;--photo:#e6edf2}
+.brand .bolt{font-family:system-ui,sans-serif;font-size:.95rem;display:inline-block;margin-left:.42rem;vertical-align:middle;line-height:1;filter:saturate(.6)}
+.hero-bottom{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;gap:clamp(1.3rem,3vw,2.4rem)}
+.hero .quote{margin-top:1.55rem}
+.orbit-art{margin:0;color:var(--blue);border:1px solid var(--rule);position:relative;overflow:hidden;aspect-ratio:5/3;min-width:0;background:color-mix(in srgb,var(--blue) 4%,var(--paper))}
+.orbit-art svg{display:block;width:100%;height:100%}
+.timeline{position:relative}
+.timeline-line{position:relative;padding-left:1rem;border-top:0;border-left:1px solid var(--rule);grid-template-columns:6.25rem minmax(0,1fr)}
+.timeline-line::before{content:"";position:absolute;left:-4px;top:1.24rem;width:7px;height:7px;border-radius:50%;border:1px solid var(--blue);background:var(--paper)}
+.timeline-line:last-child::before{background:var(--blue)}
+.timeline-line:last-child p{color:var(--ink);font-weight:550}
+@media(max-width:850px){.hero-bottom{grid-template-columns:1.25fr 1fr}.orbit-art{max-width:22rem}.brand .bolt{font-size:.85rem}}
+@media(max-width:520px){.hero-bottom{grid-template-columns:1fr;gap:1.35rem}.orbit-art{width:100%;max-width:100%;aspect-ratio:2.55/1}.orbit-art svg{height:100%;width:100%}.timeline-line{grid-template-columns:5.4rem minmax(0,1fr);padding-left:.8rem}.hero .quote{margin-top:1.2rem}}
 
-      <section class="text-white">
-      </section>
-    </section>
 
-    <section id="contact">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-8 mx-auto text-center">
-            <h2 class="section-heading">Contacts & Links</h2>
-            <hr class="my-4">
-            </div>
-        </div>
-        <div class="row">
-          <div class="col-lg-4 mx-auto text-center contact-box">
-            <a href="#">
-            <i class="fa fa-at fa-3x mb-3 sr-contact"></i>
-            <p class="text-center">jignaciofvm@gmail.com</p>
-            </a>
-          </div>
-          <div class="col-lg-4 mx-auto text-center contact-box">
-            <a target="_blank" href="https://github.com/jignaciofvm">
-            <i class="fab fa-github fa-3x mb-3 sr-contact"></i>
-            <p>GitHub</p>
-            </a>
-          </div>
-          <div class="col-lg-4 mx-auto text-center contact-box">
-            <a target="_blank" href="http://www.linkedin.com/in/jose-ignacio-fernandez-villa/">
-            <i class="fab fa-linkedin fa-3x mb-3 sr-contact"></i>
-            <p>Linkedin</p>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
+/* An original, interactive detail inspired by experimentation, not a dashboard. */
+.local-clock{display:flex;align-items:center;gap:.45rem;margin-top:1.55rem;font: .84rem/1.5 var(--mono);letter-spacing:-.02em;color:var(--muted)}
+.local-clock time{font-variant-numeric:tabular-nums;color:var(--blue)}
+.orbit-art{aspect-ratio:auto}
+.orbit-art svg{aspect-ratio:5/3;height:auto;width:100%}
+.orbit-cursor{transform:translate(78px,125px);transform-origin:0 0}
+.orbit-art[data-stage="measure"] .orbit-cursor{transform:translate(149px,86px)}
+.orbit-art[data-stage="refine"] .orbit-cursor{transform:translate(278px,22px)}
+.orbit-controls{border-top:1px solid var(--rule);padding:.5rem .7rem .65rem;background:var(--paper)}
+.orbit-controls>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem}
+.orbit-step{color:var(--muted);background:none;border:0;border-bottom:1px solid transparent;min-height:2.1rem;padding:.3rem .1rem;font: .77rem/1.4 var(--mono);letter-spacing:-.02em}
+.orbit-step:hover,.orbit-step[aria-pressed=true]{color:var(--blue)}
+.orbit-step[aria-pressed=true]{font-weight:650;border-bottom-color:var(--blue)}
+.orbit-caption{font-size:.77rem;line-height:1.5;min-height:1.6em;margin-top:.45rem;text-align:center;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){
+ .orbit-cursor{transition:transform 420ms cubic-bezier(.2,.8,.2,1)}
+ body,.sidebar,.orbit-controls,.orbit-art,.portrait,dialog{transition:color 190ms ease,background-color 190ms ease,border-color 190ms ease}
+ .hero h1 span,.brand span,.local-clock time,.theme-option,.orbit-step,.orbit-art svg,p,h2,h3{transition:color 190ms ease}
+}
+@media(max-width:520px){.hero-bottom{gap:1.4rem}.local-clock{margin-top:1rem}.orbit-art{aspect-ratio:auto;max-width:none}.orbit-art svg{aspect-ratio:2.4/1}.orbit-controls{padding:.35rem .65rem .6rem}.orbit-step{font-size:.84rem;min-height:2.75rem}.orbit-caption{font-size:.84rem}}
 
-    <!-- Bootstrap core JavaScript -->
-    <script src="public/vendor/jquery/jquery.min.js"></script>
-    <script src="public/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Plugin JavaScript -->
-    <script src="public/vendor/jquery-easing/jquery.easing.min.js"></script>
-    <script src="public/vendor/scrollreveal/scrollreveal.min.js"></script>
-    <script src="public/vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+/* A warmer human moment: a minimal, original Mediterranean horizon. */
+#philosophy{--warm:#a65739}
+:root[data-theme="dark"] #philosophy{--warm:#e8a47a}
+#philosophy .principles{max-width:none;gap:0;margin-top:1.55rem}
+#philosophy .principles article{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);border-top:1px solid var(--rule);padding:1rem 0}
+#philosophy .principles h3{display:flex;align-items:center;gap:.65rem;line-height:1.45}
+.principle-emoji{font-size:1.18rem;line-height:1;flex-shrink:0}
+.philosophy-close{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;gap:clamp(1.3rem,4vw,2.7rem);margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--rule)}
+.life-motto{font-size:clamp(1.5rem,3.3vw,2.45rem);font-weight:550;line-height:1.16;letter-spacing:-.05em;color:var(--ink)}
+.life-motto span{color:var(--warm)}
+.med-scene{margin:0;min-width:0;border:1px solid var(--rule);overflow:hidden;background:var(--paper);--sky:#f3dec2;--sun:#d97c4c;--land:#aa7355;--water:#628b9a;--wave:#c4d6d5;--reflection:#f6cb91;--star:#f7d8aa}
+.med-scene[data-sky="dusk"]{--sky:#333d59;--sun:#ee9768;--land:#454a61;--water:#314b62;--wave:#6d8496;--reflection:#e69c6d}
+.med-scene svg{width:100%;height:auto;display:block}
+.med-sky{fill:var(--sky)}.med-sun{transform:translateY(0)}.med-scene[data-sky="dusk"] .med-sun{transform:translateY(41px)}.med-sun-fill{fill:var(--sun)}
+.med-land{fill:var(--land)}.med-land.far{opacity:.7}.med-water{fill:var(--water)}.med-waves{stroke:var(--wave);stroke-width:1;opacity:.63}.med-reflection{stroke:var(--reflection);opacity:.77}.med-stars{fill:var(--star);opacity:0}.med-scene[data-sky="dusk"] .med-stars{opacity:1}
+.med-control{display:flex;flex-direction:column;align-items:flex-start;padding:.55rem .7rem .65rem;gap:.25rem}
+.med-toggle{border:0;background:transparent;color:var(--warm);padding:.35rem 0;min-height:2.5rem;font:600 .85rem/1.3 var(--mono);letter-spacing:-.025em}
+.med-toggle:hover{text-decoration:underline;text-underline-offset:.25rem}.med-toggle:focus-visible{outline-color:var(--warm)}
+.med-time{font-size:.82rem;line-height:1.4;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.med-sun{transition:transform 850ms cubic-bezier(.2,.7,.25,1)}.med-sky,.med-sun-fill,.med-land,.med-water,.med-stars{transition:fill 850ms ease,opacity 850ms ease}.med-waves,.med-reflection{transition:stroke 850ms ease}}
+@media(max-width:520px){#philosophy .principles article{display:block}#philosophy .principles h3{margin-bottom:.4rem}.philosophy-close{grid-template-columns:1fr;gap:1.35rem;margin-top:1.4rem}.life-motto{font-size:1.9rem}.med-toggle{min-height:2.75rem}}
 
-    <!-- Custom scripts for this template -->
-    <script src="public/js/creative.min.js"></script>
 
-  </body>
+/* Hand-drawn Mediterranean accents, integrated with the existing visual system. */
+.local-detail{display:flex;align-items:center;gap:1.05rem;margin-top:1.25rem}
+.local-detail .local-clock{margin:0;white-space:nowrap}
+.horizon-mark{flex:none;color:var(--blue);opacity:.9}.horizon-sun{stroke:var(--sun-accent)}
+:root[data-theme="light"]{--sun-accent:#a65739;--olive-accent:#64785a;--terrace-ink:#536b7d}
+:root[data-theme="dark"]{--sun-accent:#e8a47a;--olive-accent:#9aa985;--terrace-ink:#a7bac7}
+.life-grid{grid-template-columns:minmax(0,1fr) minmax(0,19rem);gap:clamp(1.5rem,4vw,2.7rem);align-items:center}
+#life .portrait{aspect-ratio:auto;min-width:0;background:transparent;display:block;width:100%;border:0}
+#life .portrait img:not([hidden]){display:block;width:100%;height:auto;max-height:30rem;object-fit:contain}
+.life-art{width:100%;color:var(--terrace-ink);padding:.5rem 0}
+.life-art svg{display:block;width:100%;height:auto}
+.terrace-line,.terrace-person,.terrace-sea{stroke:currentColor}
+.terrace-person{fill:var(--paper)}.terrace-person path:nth-child(n+2){fill:none}
+.terrace-warm{stroke:var(--sun-accent)}
+.terrace-table,.terrace-bowl{fill:var(--paper)}
+.terrace-drink{fill:var(--sun-accent);stroke:var(--sun-accent);opacity:.7}
+.terrace-olive{fill:var(--olive-accent);stroke:var(--olive-accent)}
+.terrace-olive-stem{stroke:var(--olive-accent)}
+@media(max-width:850px){.life-grid{grid-template-columns:minmax(0,1fr) minmax(0,16.5rem)}}
+@media(max-width:520px){.local-detail{margin-top:1rem;gap:.9rem}.horizon-mark{width:62px;height:28px}.life-grid{grid-template-columns:1fr;gap:1.2rem}#life .portrait{width:100%;max-width:22rem}.life-art{padding:.2rem 0}}
+
+
+/* Dark only; the Mediterranean signature sits immediately beneath the title. */
+.hero-copy{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:1.55rem}
+.hero-copy .horizon-mark{width:124px;height:55px;display:block;margin:0;opacity:.95}
+.hero-text{width:100%}.hero-text .local-clock{margin-top:1.35rem}
+@media(max-width:850px){.sidebar{grid-template-columns:1fr;grid-template-areas:"brand" "nav"}}
+@media(max-width:520px){.hero-copy{gap:.9rem}.hero-copy .horizon-mark{width:112px;height:50px}.hero-text .local-clock{margin-top:1rem}}
+
+
+.hero h1{text-align:center;margin-bottom:2.1rem}.hero-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;align-items:stretch}
+.hero-pair figure{margin:0;width:100%;max-width:none;display:flex;flex-direction:column;justify-content:space-between}
+.sun-panel{border:1px solid var(--rule);min-width:0;background:var(--paper)}.sun-canvas{aspect-ratio:5/3;display:grid;place-items:center;min-height:0;background:color-mix(in srgb,var(--blue) 4%,var(--paper))}
+.sun-canvas .horizon-mark{width:62%;height:auto;margin:0;color:var(--blue)}
+.sun-caption{padding:.5rem .7rem .65rem;border-top:1px solid var(--rule);text-align:center;flex:1;background:var(--paper)}
+.sun-label{display:flex;align-items:center;justify-content:center;min-height:2.1rem;font:600 .77rem/1.4 var(--mono);letter-spacing:-.02em;color:var(--sun-accent)}
+.sun-caption p{font-size:.77rem;line-height:1.5;min-height:1.6em;margin-top:.45rem}
+.hero-pair .orbit-art svg{aspect-ratio:5/3;width:100%;height:auto}
+.hero-meta{text-align:center;margin-top:1.8rem;display:grid;gap:.45rem}.hero-meta .sub{max-width:none}.hero-meta .quote{margin:0}.hero-meta .local-clock{margin:0;justify-content:center}
+.hero{padding-bottom:3rem}
+@media(max-width:520px){.hero h1{text-align:left;margin-bottom:1.5rem}.hero-pair{grid-template-columns:1fr;gap:1.2rem}.sun-canvas{aspect-ratio:2.5/1}.sun-canvas .horizon-mark{width:45%}.sun-caption,.orbit-controls{padding:.35rem .65rem .6rem}.sun-label{min-height:2.75rem;font-size:.84rem}.sun-caption p{font-size:.84rem}.hero-meta{margin-top:1.3rem;text-align:left}.hero-meta .local-clock{justify-content:flex-start}}
+
+
+.hero-pair{gap:2.1rem;position:relative}.hero-pair::after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--rule)}
+.hero-pair .sun-panel,.hero-pair .orbit-art{border:0;background:transparent}.sun-canvas{background:transparent}
+.hero-pair .sun-caption,.hero-pair .orbit-controls{background:transparent;border-top:1px solid var(--rule)}
+.hero-pair .orbit-art svg{opacity:.95}
+@media(max-width:520px){.hero-pair::after{display:none}}
+
+</style>
+
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<div class="layout">
+<header class="sidebar">
+<a class="brand" href="#home" aria-label="Nacho, home">Nacho<span>.</span><span class="bolt" aria-hidden="true">⚡</span></a>
+<nav aria-label="Main navigation"><a href="#home" aria-current="location">Home</a><a href="#work">Work</a><a href="#life">Life</a><a href="#philosophy">Philosophy</a></nav>
+
+
+</header>
+<main>
+<section id="home" class="hero" aria-labelledby="hero-title">
+<h1 id="hero-title">Move with purpose.<span>Live with intention.</span></h1>
+<div class="hero-pair"><figure class="sun-panel"><div class="sun-canvas"><svg class="horizon-mark" aria-hidden="true" focusable="false" width="124" height="55" viewBox="0 0 72 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path class="horizon-sun" d="M25 17a11 11 0 0 1 22 0" stroke-width="1.5" stroke-linecap="round"/><g stroke="currentColor" stroke-width="1.15" stroke-linecap="round"><path d="M3 17h66M8 23h21m6 0h22m5 0h6M16 28h16m7 0h15"/></g></svg></div><figcaption class="sun-caption"><div class="sun-label">Live slowly.</div><p>Enjoy the little things.</p></figcaption></figure><figure class="orbit-art" data-stage="execute" aria-label="An interactive iteration loop"><svg aria-hidden="true" focusable="false" viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" stroke="currentColor" stroke-opacity=".14" stroke-width=".7"/></pattern><linearGradient id="track" x1="25" y1="150" x2="275" y2="30" gradientUnits="userSpaceOnUse"><stop stop-color="currentColor" stop-opacity=".14"/><stop offset=".65" stop-color="currentColor" stop-opacity=".85"/><stop offset="1" stop-color="currentColor"/></linearGradient></defs>
+<rect width="300" height="180" fill="url(#grid)"/>
+<g transform="translate(152 90) rotate(-23)">
+<ellipse rx="111" ry="43" stroke="currentColor" stroke-opacity=".35" stroke-width="1"/>
+<ellipse rx="80" ry="29" stroke="currentColor" stroke-opacity=".26" stroke-width="1"/>
+<ellipse rx="48" ry="17" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+<path d="M-111 0 A111 43 0 0 1 0 -43" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 5"/>
+<path d="M0 -43 A111 43 0 0 1 111 0" stroke="currentColor" stroke-width="2.2"/>
+<circle cx="111" cy="0" r="4.5" fill="currentColor"/>
+<circle cx="-80" cy="0" r="2.5" fill="currentColor" opacity=".8"/>
+<circle cx="0" cy="0" r="5" fill="currentColor"/>
+</g>
+<path d="M19 150 L53 150 L78 125 L103 125 L149 86 L182 86 L211 47 L249 47 L278 22" stroke="url(#track)" stroke-width="1.2" stroke-linejoin="round"/>
+<circle cx="278" cy="22" r="2.8" fill="currentColor"/>
+<g class="orbit-cursor"><circle r="9" stroke="currentColor" stroke-opacity=".48" stroke-width="1"/><circle r="4.3" fill="currentColor"/></g>
+<path d="M10 25V10H25M275 10H290V25M10 155V170H25M275 170H290V155" stroke="currentColor" stroke-opacity=".65"/>
+</svg><figcaption class="orbit-controls"><div role="group" aria-label="Iteration stage"><button type="button" class="orbit-step" data-stage="execute" aria-pressed="true">Execute</button><button type="button" class="orbit-step" data-stage="measure" aria-pressed="false">Measure</button><button type="button" class="orbit-step" data-stage="refine" aria-pressed="false">Refine</button></div><p class="orbit-caption" id="orbit-caption" aria-live="polite">Start small. Ship the first version.</p></figcaption></figure></div><div class="hero-meta"><p class="sub">Nacho · Spain · Move fast at work, live slowly at home</p>
+<p class="quote">Think in weeks. Build for years.</p><p class="local-clock"><span aria-hidden="true">◷</span> <span>Spain ·</span> <time id="spain-clock" aria-label="Time in mainland Spain">--:--</time></p></div>
+</section>
+<section id="work" class="section" aria-labelledby="work-title">
+<h2 id="work-title">Work</h2>
+<p class="subtitle">Senior Manager · Organizational Intelligence</p>
+<p class="lead">Shaping how a Spanish-founded tech unicorn operates and scales globally, connecting strategy, data, financial performance and AI.</p>
+<ul class="list">
+<li><h3>Financial performance</h3><p>Connecting business decisions with profitable growth.</p></li>
+<li><h3>Organization &amp; operations</h3><p>Designing how teams work across countries.</p></li>
+<li><h3>Data, products &amp; AI</h3><p>Simplifying processes and building tools that make work easier.</p></li>
+<li><h3>Equity &amp; incentives</h3><p>Aligning incentives with long-term value creation.</p></li>
+</ul>
+<div class="timeline" aria-label="Career progression"><h3>The journey so far</h3>
+<div class="timeline-line"><time datetime="2021-09">Sep 2021</time><p>Ops Analyst</p></div>
+<div class="timeline-line"><time datetime="2022-02">Feb 2022</time><p>People Strategy Analyst</p></div>
+<div class="timeline-line"><time datetime="2022-09">Sep 2022</time><p>Senior People Strategy Analyst</p></div>
+<div class="timeline-line"><time datetime="2024-04">Apr 2024</time><p>Organization Strategy Manager</p></div>
+<div class="timeline-line"><time datetime="2025-09">Sep 2025</time><p>Organizational Intelligence Manager</p></div>
+<div class="timeline-line"><time datetime="2025-11">Nov 2025</time><p>Senior Organizational Intelligence Manager</p></div>
+</div>
+</section>
+<section id="life" class="section" aria-labelledby="life-title">
+<div class="life-grid"><div class="life-copy"><h2 id="life-title">Life</h2><p>Move fast at work, live slowly at home. Keeping space outside work matters just as much as making progress at it.</p></div><div class="portrait"><img id="portrait" hidden alt="A photo chosen for Life">
+<div class="life-art" id="portrait-placeholder">
+<svg role="img" aria-label="Two people chatting over drinks and olives by a sunny sea" viewBox="0 0 380 234" xmlns="http://www.w3.org/2000/svg" fill="none">
+<!-- Sun and horizon, in the same restrained palette as the rest of the site. -->
+<g class="terrace-sea" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25">
+<path class="terrace-warm" d="M168 54a22 22 0 0 1 44 0"/>
+<path d="M22 54H358M36 63H78M102 63H150M224 63H258M282 63H342M42 72H63M303 72H334"/>
+<path d="M37 213H343" opacity=".58"/>
+</g>
+<!-- Two chairs, set apart so the figures and table are readable. -->
+<g class="terrace-line" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 124Q43 124 43 132V166Q43 174 51 174H100M48 174L42 212M96 174L103 212M48 150H63"/>
+<path d="M332 124Q337 124 337 132V166Q337 174 329 174H280M332 174L338 212M284 174L277 212M332 150H317"/>
+</g>
+<!-- Left person, relaxed silhouette and a raised glass. -->
+<g class="terrace-person" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 79C77 68 84 58 96 58C107 58 113 66 113 76L120 84L114 87L112 96Q104 103 95 95L90 106L80 102L86 91Q81 88 80 79Z"/>
+<path d="M79 77Q75 64 87 56Q101 49 111 62Q113 65 113 70M88 61Q91 67 106 69"/>
+<path d="M110 80H111M111 90L107 91"/>
+<path d="M88 102Q70 103 63 120L60 148Q64 158 78 161H109L113 135L107 112Q100 104 96 104Z"/>
+<path d="M72 115Q78 124 81 137L107 128L125 108Q131 104 134 110L120 137Q115 144 106 146L84 152Q72 152 68 141"/>
+<path d="M84 160Q101 159 115 168L120 191L110 197L100 176L78 176Q65 174 61 158M110 197L113 207H132Q138 207 138 211H112Q108 209 108 203"/>
+<path d="M83 176L86 204L80 210H66Q62 208 67 205L75 201L73 177"/>
+<path d="M101 104L110 100"/>
+</g>
+<!-- Right person, a second distinct silhouette and drink. -->
+<g class="terrace-person" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M297 79C300 67 291 57 281 58C270 58 263 66 263 76L256 84L262 87L264 96Q272 103 282 95L289 106L300 102L292 91Q297 87 297 79Z"/>
+<path d="M298 79Q303 68 296 58Q288 48 275 54Q265 57 263 70M281 56Q277 69 265 71M293 61Q301 74 298 97"/>
+<path d="M266 80H267M265 90L269 91"/>
+<path d="M289 103Q310 105 316 120L320 148Q315 159 302 161H271L267 135L274 112Q280 105 284 105Z"/>
+<path d="M308 115Q302 124 299 137L273 128L255 108Q249 104 246 110L260 137Q265 144 274 146L296 152Q308 152 312 141"/>
+<path d="M296 160Q279 159 265 168L260 191L270 197L280 176L302 176Q315 174 319 158M270 197L267 207H248Q242 207 242 211H268Q272 209 272 203"/>
+<path d="M297 176L294 204L300 210H314Q318 208 313 205L305 201L307 177"/>
+</g>
+<!-- A pair of glasses in the foreground and a small shared bowl of olives. -->
+<g class="terrace-line" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+<path d="M122 91H139L136 111H125Z"/><path d="M241 91H258L255 111H244Z"/>
+<path class="terrace-drink" d="M125 101H136L135 109H126ZM244 101H255L254 109H245Z" stroke-width=".8"/>
+<path d="M190 154V210M172 211H208"/>
+<ellipse class="terrace-table" cx="190" cy="152" rx="70" ry="12"/>
+<path d="M120 152Q190 171 260 152" opacity=".65"/>
+<path class="terrace-bowl" d="M169 146Q171 157 190 157Q209 157 211 146"/>
+<ellipse class="terrace-bowl" cx="190" cy="146" rx="21" ry="5.6"/>
+<g class="terrace-olive" stroke-width=".9"><ellipse cx="179" cy="145" rx="4" ry="2.6" transform="rotate(-20 179 145)"/><ellipse cx="188" cy="143" rx="4.3" ry="2.8" transform="rotate(26 188 143)"/><ellipse cx="198" cy="146" rx="4" ry="2.5"/><ellipse cx="188" cy="148" rx="4" ry="2.3" transform="rotate(-12 188 148)"/></g>
+<path d="M195 140Q198 132 202 132" class="terrace-olive-stem"/>
+</g>
+</svg></div></div></div>
+</section>
+<section id="philosophy" class="section" aria-labelledby="philosophy-title">
+<h2 id="philosophy-title">Philosophy</h2>
+<div class="principles">
+<article><h3><span class="principle-emoji" aria-hidden="true">🏔️</span> Do hard things.</h3><p>Discomfort is often the price of becoming better.</p></article>
+<article><h3><span class="principle-emoji" aria-hidden="true">🌊</span> Live slowly.</h3><p>Long lunches, good conversations and time outdoors. Not everything needs to be optimized.</p></article>
+<article><h3><span class="principle-emoji" aria-hidden="true">☀️</span> Be present.</h3><p>Ambition matters, but so does enjoying the life you’re building.</p></article>
+<article><h3><span class="principle-emoji" aria-hidden="true">🫒</span> Less, but better.</h3><p>Spend your energy on the people and things that really matter.</p></article>
+</div>
+<div class="philosophy-close">
+<p class="life-motto">Push your limits.<br><span>Enjoy the little things.</span></p>
+<figure class="med-scene" data-sky="day" aria-label="A playful Mediterranean horizon">
+  <svg aria-hidden="true" focusable="false" viewBox="0 0 360 156" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect class="med-sky" width="360" height="156"/>
+    <g class="med-sun"><circle class="med-sun-fill" cx="230" cy="48" r="25"/></g>
+    <path class="med-land" d="M0 94V80L28 74L51 84L75 76L114 94Z"/>
+    <path class="med-land far" d="M266 94L290 85L309 89L327 78L348 84L360 80V94Z"/>
+    <rect class="med-water" y="94" width="360" height="62"/>
+    <g class="med-waves" stroke-linecap="round">
+      <path d="M0 106H78M95 106H147M168 106H252M276 106H329M335 106H360"/>
+      <path d="M20 120H126M144 120H195M262 120H343"/>
+      <path d="M0 137H60M80 137H174M198 137H273M291 137H360"/>
+    </g>
+    <g class="med-reflection" stroke-linecap="round"><path d="M217 103H244M205 114H255M217 128H248M230 142H261" stroke-width="2"/></g>
+    <g class="med-stars"><circle cx="48" cy="25" r="1.5"/><circle cx="100" cy="42" r="1"/><circle cx="309" cy="28" r="1.7"/></g>
+  </svg>
+  <figcaption class="med-control"><button type="button" class="med-toggle" id="med-toggle" aria-pressed="false">🌅 Let the sun set</button><span class="med-time" id="med-time" aria-live="polite">A moment to slow down.</span></figcaption>
+</figure>
+</div>
+</section>
+<footer><p class="footer-note">Nacho<span style="color:var(--blue)">.</span></p><div class="footer-right"><div id="social-links" class="social" aria-label="Social profiles"></div></div></footer>
+</main>
+</div>
+
+<script id="profile-config" type="application/json">{"photo":"","linkedin":"","x":"","github":""}</script>
+<script>
+(()=>{const root=document.documentElement, preview=root.dataset.preview==='true', key='nacho-portfolio-theme-profile';
+const base=JSON.parse(document.getElementById('profile-config').textContent);let profile={...base},draftPhoto='';
+if(preview){try{profile={...base,...JSON.parse(localStorage.getItem(key)||'{}')}}catch(e){}}
+const validUrl=v=>{try{const u=new URL(v);return u.protocol==='https:'||u.protocol==='http:'?u.href:''}catch(e){return''}};
+const safePhoto=v=>typeof v==='string'&&/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(v)?v:'';
+function render(){const image=document.getElementById('portrait'),ph=document.getElementById('portrait-placeholder'),src=safePhoto(profile.photo);if(src){image.src=src;image.hidden=false;ph.hidden=true}else{image.removeAttribute('src');image.hidden=true;ph.hidden=false}
+const links=document.getElementById('social-links');links.replaceChildren();for(const [field,label] of [['linkedin','LinkedIn'],['x','X'],['github','GitHub']]){const url=validUrl(profile[field]);if(url){const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a)}else if(preview){const span=document.createElement('span');span.className='unconfigured';span.textContent=label;span.title='Add a link using Customize';links.append(span)}}}
+render();
+const nav=[...document.querySelectorAll('nav a')];const sections=nav.map(a=>document.querySelector(a.getAttribute('href')));function current(){let n=0;for(let i=0;i<sections.length;i++)if(sections[i].getBoundingClientRect().top<=Math.min(160,innerHeight*.28))n=i;if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)n=sections.length-1;nav.forEach((a,i)=>i===n?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))}window.addEventListener('scroll',current,{passive:true});window.addEventListener('resize',current);current();
+
+})();
+</script>
+
+
+
+
+<script>
+(()=>{const clock=document.getElementById('spain-clock'),formatter=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function updateClock(){const now=new Date();clock.textContent=formatter.format(now);clock.dateTime=now.toISOString()}
+updateClock();setInterval(updateClock,15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updateClock()});
+const diagram=document.querySelector('.orbit-art'), steps=[...diagram.querySelectorAll('.orbit-step')],caption=document.getElementById('orbit-caption');
+const captions={execute:'Start small. Ship the first version.',measure:'Read the outcome, not the activity.',refine:'Correct what matters. Repeat.'};
+function select(stage){if(!Object.hasOwn(captions,stage))return;diagram.dataset.stage=stage;steps.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.stage===stage)));caption.textContent=captions[stage]}
+steps.forEach(btn=>btn.addEventListener('click',()=>select(btn.dataset.stage)));select(diagram.dataset.stage);
+})();
+</script>
+
+
+<script>
+(()=>{const scene=document.querySelector('.med-scene'),button=document.getElementById('med-toggle'),caption=document.getElementById('med-time');
+function apply(dusk){scene.dataset.sky=dusk?'dusk':'day';button.setAttribute('aria-pressed',String(dusk));button.textContent=dusk?'☀️ Bring back the sun':'🌅 Let the sun set';caption.textContent=dusk?'Take a breath. Enjoy the moment.':'A moment to slow down.'}
+button.addEventListener('click',()=>apply(scene.dataset.sky!=='dusk'));apply(scene.dataset.sky==='dusk');
+})();
+</script>
+
+</body></html>
